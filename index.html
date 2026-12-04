@@ -1,8 +1,42 @@
 <!doctype html>
-<html lang="zh-Hans">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>网页访问测试</title>
-<style>body{margin:12vh auto;padding:0 22px;max-width:36rem;font:1.1rem/1.7 system-ui;color:#272722;background:#fcfaf5}</style>
-<main><h1>网页访问测试</h1><p>如果你能看到这行中文，说明这个 GitHub Pages 网址在你当前的网络上可以打开。</p><p>请告诉我你是用微信打开的，还是用手机浏览器打开的。谢谢！</p></main>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Avery Sun’s individual artworks and series.">
+  <meta name="referrer" content="no-referrer">
+  <title>Avery Sun</title>
+  <link rel="stylesheet" href="styles.css?v=aligned-covers">
+  <script src="content.js?v=me-and-my-bubble-tea" defer></script>
+  <script src="app.js?v=individual-navigation" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to artwork</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#gallery">
+        <img src="assets/avery-sun-logo.webp" alt="Avery Sun" width="840" height="265">
+      </a>
+      <nav class="primary-nav" aria-label="Gallery">
+        <a href="#gallery" data-label="individual">Individual Art</a>
+        <a href="#series" data-label="series">Series</a>
+      </nav>
+      <div class="language" role="group" aria-label="Language">
+        <button type="button" lang="en" data-language="en" aria-pressed="true">English</button>
+        <span aria-hidden="true">|</span>
+        <button type="button" lang="zh-Hans" data-language="zh" aria-pressed="false">中文</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <noscript>
+    <p class="no-script">Enable JavaScript to browse Avery Sun’s artwork. 请启用 JavaScript 浏览 Avery Sun 的作品。</p>
+  </noscript>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="wordmark" href="#gallery">Avery Sun</a>
+      <a class="back-top" href="#main">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
 </html>
